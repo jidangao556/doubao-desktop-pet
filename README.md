@@ -1,5 +1,7 @@
 # 豆包桌宠 · Doubao Desktop Pet
 
+[简体中文](README.md) | [English](README.en.md)
+
 一只住在 Windows 桌面上的小宠物。它会在你打字时一缩一缩、移鼠标时东张西望，被点一下会跳起来说句话，也能用你自己的照片当造型、用你自己的录音（甚至视频里的声音）当它的嗓子。
 
 **单文件实现**：整个程序就是一个 `pet.ps1`（PowerShell + WPF），不需要 Python、不需要 Node、不用装任何依赖 —— Windows 10/11 自带 PowerShell 就能跑。
